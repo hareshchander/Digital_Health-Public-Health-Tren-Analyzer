@@ -1,0 +1,8 @@
+streamlit
+pandas
+pymupdf
+pytesseract
+plotly
+matplotlib
+google-generativeai
+pillow

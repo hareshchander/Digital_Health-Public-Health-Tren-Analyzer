@@ -1,0 +1,16 @@
+Patient Name: John Doe
+Date: 20/06/2026
+Lab Report ID: 67890
+
+COMPLETE BLOOD COUNT (CBC)
+--------------------------
+Hemoglobin: 13.8 g/dL
+White Blood Cells (WBC): 8200 /µL
+Platelets: 230000 /µL
+
+BIOCHEMISTRY
+------------
+Blood Glucose: 110 mg/dL
+Total Cholesterol: 195 mg/dL
+LDL: 105 mg/dL
+HDL: 45 mg/dL
